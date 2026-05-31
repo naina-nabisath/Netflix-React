@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.text-stroke-white {
+    -webkit-text-straoke: 2px white;
+    color: black  
+}
